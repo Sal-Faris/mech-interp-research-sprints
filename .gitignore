@@ -1,0 +1,26 @@
+# Private sprawling AI exploration labs (separate nested private git repos!)
+_ai_lab/
+**/_ai_lab/
+
+# Python / ML caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Heavy local activations, checkpoints & datasets
+data_cache/
+outputs/cache/
+*.npy
+*.npz
+*.pt
+*.pth
+*.safetensors
+*.zip
+*.tgz
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
