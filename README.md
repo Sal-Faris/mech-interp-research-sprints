@@ -2,4 +2,5 @@
 
 Focused, from-scratch research sprints built one component at a time.
 
-- [01-geometric-neural-decompilation/](01-geometric-neural-decompilation/) — Starting with **Phase 1** (clean unsupervised geometric atlas).
+- **Ultimate Big-Picture Vision (All Sprints):** [VISION.md](VISION.md)
+- **Active Sprint:** [01-geometric-neural-decompilation/](01-geometric-neural-decompilation/) — Starting with **Phase 1** (clean unsupervised geometric atlas).
