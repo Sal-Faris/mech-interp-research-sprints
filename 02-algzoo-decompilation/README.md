@@ -9,8 +9,8 @@ Applying our architecture-agnostic geometric & decompilation methods (built in `
 ## Concrete Progress Tracker
 
 - [x] **Step 1 (Exploratory in `_ai_lab/`):** Plug-and-play geometric, spectral (`W_hh`), readout (`W_out`), and new-max Garbage-Collection (`FREE`) scan across 6 AlgZoo models (`5` RNNs + `1` Attention-Only Transformer).
-- [ ] **Step 2:** Decode the remaining `9/16` clock/carry neurons in ARC's 432-param `example_2nd_argmax` RNN (exact `old_max -> 2nd_max` handoff & 1st-max suppression mechanism).
-- [ ] **Step 3:** Exact **Weight Accounting (`W = W_decompiled + W_res`)** + **Compiled-Only Replacement Test** on `16 x 16` `W_hh` and `10 x 16` `W_out` (measuring accuracy when `W_res = 0`).
-- [ ] **Step 4:** Error forensics on the `4.9%` failure cases + developmental geometry across public AlgZoo training checkpoints (`n_seqs = 2^20 .. 2^30`).
-- [ ] **Step 5:** Extend full weight-accounted decompilation to `Median (h=16, RMSE=0.000)`, `Argmedian`, and `Longest-Cycle Transformer (h=8)`.
+- [x] **Step 2:** Complete 4-module decompilation & surgical double-dissociation proofs of ARC's 432-param `example_2nd_argmax` RNN (Max Ratchet, New-Max Trigger, Dual-Role `42.6°/step` GapBank Oscillator + Common-Mode Nullspace Wipe, Spinning Clock, and Two-Circuit Fourier Veto).
+- [x] **Step 3:** Exact **Weight Accounting (`W = W_decompiled + W_res`)**, Signal-vs-Fake-Bias `W_hh` audit (`167/256` true signal wires), and **100% Handmade Zero-SGD Wave-Cancellation Twin** (`h = 32` 3-phase Mercedes-Benz / `h = 40` 4-phase, `97.9%` accuracy — beating ARC's `95.3%`!).
+- [x] **Step 4:** Zero-fit mechanistic error predictor (`0.916` AUROC, `15.9×` top-5% risk lift), developmental birth (`2^20..2^30`), OOD & All-Negative `96.9%` 1st-Argmax Inversion, and cross-seed/width universality audit vs. human shift-register control.
+- [ ] **Step 5:** Extend full decompilation + zero-SGD handmade compilation to `Longest-Cycle Transformer (h=8, L=2)` (Hollow `S²` + 2D Horseshoe), `Median (h=16)`, and `Argmedian (h=16)`.
 - [ ] **Clean Rebuild & Write-Up**
