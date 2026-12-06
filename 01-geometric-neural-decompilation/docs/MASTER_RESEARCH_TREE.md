@@ -164,6 +164,7 @@ flowchart TD
   - **Equality Saturation / E-Graphs (`egg` / `egglog`):** Canonicalize algebraically equivalent messy polysemantic implementations into *one* clean IR block.
   - **Milestone:** Decompile one real GPT-2 circuit into executable Geometric IR and measure side-by-side functional fidelity!
   - **Long-Term Auto-Mech-Interp (`[P3 | IDEA]` — RL / Search Decompiler):** Once Phases 1–3 supply a **finite verified action space** (Periodic Table Shapes × Ops + IR rewrites) and an **un-gameable verifiable reward** (`-||W_res|| - α·L_replace - λ·DL(IR)` — zero squishy LLM-judge reward hacking!), an RL/search agent (analogous to AlphaProof/AlphaEvolve) can automatically search for minimal, weight-verified decompilations at scale!
+  - **Queryable Decompiled IR / Activation Search Oracle (`[P3 | IDEA]`):** Humans don't read a 50M-line decompiled codebase top to bottom — query the verified IR index by target behavior (e.g., safety/deception examples) like a search engine to retrieve the exact matching lifted sub-circuit for direct human causal verification (matching even unlabeled machine-found macros against known math).
 
 </details>
 
