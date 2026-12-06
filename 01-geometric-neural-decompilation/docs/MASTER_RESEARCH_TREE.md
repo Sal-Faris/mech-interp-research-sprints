@@ -163,6 +163,7 @@ flowchart TD
   - **Library Learning (`DreamCoder` / `Stitch` + MDL Compression):** Automatically extract recurring multi-step high-level motifs across layers/tasks (just like compilers recognize `for`/`switch` from assembly).
   - **Equality Saturation / E-Graphs (`egg` / `egglog`):** Canonicalize algebraically equivalent messy polysemantic implementations into *one* clean IR block.
   - **Milestone:** Decompile one real GPT-2 circuit into executable Geometric IR and measure side-by-side functional fidelity!
+  - **Long-Term Auto-Mech-Interp (`[P3 | IDEA]` — RL / Search Decompiler):** Once Phases 1–3 supply a **finite verified action space** (Periodic Table Shapes × Ops + IR rewrites) and an **un-gameable verifiable reward** (`-||W_res|| - α·L_replace - λ·DL(IR)` — zero squishy LLM-judge reward hacking!), an RL/search agent (analogous to AlphaProof/AlphaEvolve) can automatically search for minimal, weight-verified decompilations at scale!
 
 </details>
 
